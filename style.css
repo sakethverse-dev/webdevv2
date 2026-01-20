@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #121212;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  background: #ffffff;
+  width: 360px;
+  padding: 22px;
+  border-radius: 10px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 18px;
+  color: #111;
+}
+
+.summary {
+  background: #f5f5f5;
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 15px;
+}
+
+.summary p {
+  display: flex;
+  justify-content: space-between;
+  margin: 6px 0;
+  color: #333;
+}
+
+#balance {
+  font-weight: 600;
+  color: #000;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input,
+select {
+  padding: 9px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #fafafa;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #000;
+}
+
+button {
+  padding: 10px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #333;
+}
+
+.error {
+  color: #b00020;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+#transaction-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 18px;
+}
+
+.transaction {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 10px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  background: #f2f2f2;
+  color: #222;
+}
+
+.transaction.income {
+  border-left: 4px solid #000;
+}
+
+.transaction.expense {
+  border-left: 4px solid #777;
+}
+
+.delete-btn {
+  background: transparent;
+  color: #000;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  color: #555;
+}
